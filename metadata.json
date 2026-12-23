@@ -1,0 +1,6 @@
+{
+  "name": "Touch Block",
+  "description": "Jaipur hand-block printed cotton bedsheets and artisanal home furnishings boutique with WhatsApp checkout and a full admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
